@@ -1,0 +1,8 @@
+$Database = 'pm07_v19'
+$ServerInstance = '.\SQLEXPRESS'
+$Client = 'C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\SQLCMD.EXE'
+$AsOf = '2026-11-04'
+$RestoreDatabase = 'pm07_v19_restore'
+$RestoreDataDir = 'C:\Practice07\restore-data'
+$LogicalData = 'pm07_v19'
+$LogicalLog = 'pm07_v19_log'
